@@ -3,11 +3,15 @@
     "id": "bai-01",
     "chapter": "Công nghệ 12 • Điện – Điện tử",
     "title": "Bài 1. GIỚI THIỆU TỔNG QUAN VỀ KĨ THUẬT ĐIỆN",
-    "summary": "Tóm tắt trọng tâm được hệ thống hóa từ các câu hỏi và đáp án trong tài liệu ôn tập; không phải phần lý thuyết nguyên văn riêng của sách giáo khoa.",
+    "summary": "Kĩ thuật điện nghiên cứu, thiết kế, chế tạo, vận hành và sử dụng các thiết bị, hệ thống điện nhằm sản xuất, truyền tải, phân phối và sử dụng điện năng.",
     "blocks": [
       {
-        "heading": "Kiến thức trọng tâm rút ra từ ngân hàng câu hỏi",
-        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Kĩ thuật điện là ngành kĩ thuật nghiên cứu và ứng dụng công nghệ điện, điện từ vào — sản xuất, truyền tải, phân phối và sử dụng điện năng.</li><li>Một trong các lĩnh vực chính của kĩ thuật điện là — truyền tải điện năng.</li><li>Trong hệ thống điện, nguồn điện có chức năng — tạo ra điện năng.</li><li>Lưới điện có vai trò chính là — truyền tải và phân phối điện năng.</li><li>Đối tượng sử dụng điện năng trong hệ thống điện được gọi là — tải tiêu thụ.</li><li>Thiết bị nào sau đây thuộc nhóm thiết bị tạo ra điện? — máy phát điện.</li><li>Trạm biến áp có chức năng chính là — tăng/giảm điện áp.</li><li>Kĩ thuật điện bao gồm các hoạt động — sản xuất, truyền tải, phân phối và sử dụng điện năng.</li></ul>"
+        "heading": "1. Khái niệm và các hoạt động chính",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Kĩ thuật điện</b> là lĩnh vực kĩ thuật liên quan đến điện năng và các thiết bị, hệ thống điện.</li><li>Các hoạt động chính: sản xuất điện năng; truyền tải và phân phối điện năng; sử dụng điện năng.</li><li>Hệ thống điện bao gồm các nguồn điện, lưới điện và phụ tải điện.</li></ul>"
+      },
+      {
+        "heading": "2. Vai trò của kĩ thuật điện",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Trong sản xuất: cung cấp năng lượng cho máy móc, dây chuyền công nghệ và hệ thống tự động hóa.</li><li>Trong đời sống: phục vụ chiếu sáng, sinh hoạt, thông tin liên lạc và các thiết bị gia đình.</li><li>Góp phần thúc đẩy công nghiệp hóa, hiện đại hóa và nâng cao chất lượng cuộc sống.</li></ul>"
       }
     ]
   },
@@ -15,11 +19,15 @@
     "id": "bai-02",
     "chapter": "Công nghệ 12 • Điện – Điện tử",
     "title": "Bài 2. NGÀNH NGHỀ TRONG LĨNH VỰC KĨ THUẬT ĐIỆN",
-    "summary": "Tóm tắt trọng tâm được hệ thống hóa từ các câu hỏi và đáp án trong tài liệu ôn tập; không phải phần lý thuyết nguyên văn riêng của sách giáo khoa.",
+    "summary": "Lĩnh vực kĩ thuật điện có nhiều nhóm nghề liên quan đến thiết kế, sản xuất, lắp đặt, vận hành, bảo dưỡng và sửa chữa hệ thống điện.",
     "blocks": [
       {
-        "heading": "Kiến thức trọng tâm rút ra từ ngân hàng câu hỏi",
-        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Nghề nghiệp trong lĩnh vực kĩ thuật điện gắn với các công việc chủ yếu là — thiết kế điện; sản xuất, chế tạo thiết bị điện; lắp đặt điện; vận hành điện; bảo dưỡng, sửa chữa điện.</li><li>Người làm nghề thiết kế điện ở vị trí kĩ sư phải có trình độ — đại học ngành kĩ thuật điện.</li><li>Công việc sản xuất thiết bị điện chủ yếu diễn ra ở — nhà máy, xưởng sản xuất, chế tạo thiết bị điện.</li><li>Lắp đặt điện là công việc — thi công, lắp đặt, đấu nối hệ thống điện.</li><li>Vận hành điện nhằm — duy trì hệ thống điện hoạt động ổn định.</li><li>Bảo dưỡng và sửa chữa điện là công việc nhằm — duy trì hệ thống điện, thiết bị điện hoạt động bình thường và khắc phục sự cố hệ thống điện, thiết bị điện.</li><li>Một nghề thuộc lĩnh vực kĩ thuật điện là — thợ điện.</li><li>Việc lập bản vẽ và tính toán sơ bộ thiết bị cho hệ thống điện gia đình thuộc ngành nghề nào dưới đây? — Thiết kế điện.</li></ul>"
+        "heading": "1. Các nhóm nghề trong lĩnh vực kĩ thuật điện",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Thiết kế điện:</b> thiết kế hệ thống, mạng điện và thiết bị điện; lựa chọn phương án phù hợp với yêu cầu sử dụng.</li><li><b>Sản xuất, chế tạo:</b> chế tạo, lắp ráp các thiết bị và máy điện.</li><li><b>Lắp đặt điện:</b> thi công đường dây, mạng điện, tủ điện và thiết bị điện.</li><li><b>Vận hành điện:</b> theo dõi, điều khiển và bảo đảm hệ thống điện hoạt động ổn định.</li><li><b>Bảo dưỡng, sửa chữa:</b> kiểm tra, phát hiện và khắc phục hư hỏng của thiết bị, hệ thống điện.</li></ul>"
+      },
+      {
+        "heading": "2. Yêu cầu đối với người lao động",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Có kiến thức chuyên môn về điện, thiết bị điện và hệ thống điện.</li><li>Có kĩ năng sử dụng dụng cụ, thiết bị đo và phương tiện hỗ trợ công việc.</li><li>Có khả năng đọc bản vẽ, phân tích sự cố và giải quyết vấn đề kĩ thuật.</li><li>Cẩn thận, chính xác, có trách nhiệm và tuân thủ nghiêm quy định an toàn điện.</li><li>Không ngừng cập nhật kiến thức, công nghệ mới.</li></ul>"
       }
     ]
   },
@@ -27,11 +35,19 @@
     "id": "bai-03",
     "chapter": "Công nghệ 12 • Điện – Điện tử",
     "title": "Bài 3. MẠCH ĐIỆN XOAY CHIỀU BA PHA",
-    "summary": "Tóm tắt trọng tâm được hệ thống hóa từ các câu hỏi và đáp án trong tài liệu ôn tập; không phải phần lý thuyết nguyên văn riêng của sách giáo khoa.",
+    "summary": "Mạch điện xoay chiều ba pha gồm nguồn điện ba pha, đường dây và tải ba pha. Các pha có cùng tần số, cùng biên độ và lệch pha nhau 120°.",
     "blocks": [
       {
-        "heading": "Kiến thức trọng tâm rút ra từ ngân hàng câu hỏi",
-        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Hệ thống điện xoay chiều ba pha gồm bao nhiêu dòng điện xoay chiều một pha? — 3 dòng.</li><li>Góc lệch pha giữa các pha trong hệ thống ba pha là — 120°.</li><li>Trong hệ thống ba pha đối xứng, các pha có đặc điểm nào? — Cùng biên độ, cùng tần số, lệch pha nhau từng đôi một 120°.</li><li>Máy phát điện xoay chiều ba pha có phần quay gọi là — rôto.</li><li>Trong hệ thống điện ba pha, số dây trung tính trong nối hình sao có thể là — 0 hoặc 1.</li><li>Trong sơ đồ máy phát điện ba pha, cuộn dây AX, BY, CZ lệch nhau bao nhiêu độ? — 120°.</li><li>Đơn vị của tần số dòng điện xoay chiều là — Hertz (Hz).</li><li>Trong mạch điện xoay chiều ba pha, tải có thể đấu nối theo kiểu — hình sao hoặc tam giác.</li></ul>"
+        "heading": "1. Dòng điện xoay chiều và nguồn điện ba pha",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Dòng điện xoay chiều hình sin có giá trị tức thời biến thiên theo thời gian: <b>i = Iₘsin(ωt + φ)</b>.</li><li>Giá trị hiệu dụng của dòng điện: <b>I = Iₘ/√2</b>.</li><li>Chu kì và tần số có quan hệ: <b>T = 1/f</b>.</li><li>Nguồn điện ba pha thường được tạo ra bằng máy phát điện xoay chiều ba pha, có ba cuộn dây đặt lệch nhau 120° điện trong không gian.</li><li>Ba sức điện động hoặc dòng điện pha có cùng tần số, cùng biên độ và lệch pha nhau 120°.</li></ul>"
+      },
+      {
+        "heading": "2. Cách nối nguồn và tải ba pha",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Nối hình sao (Y):</b> nối một đầu của ba pha với nhau tạo thành điểm trung tính; ba đầu còn lại nối với dây pha.</li><li><b>Nối hình tam giác (Δ):</b> cuối cuộn dây này nối với đầu cuộn dây tiếp theo, tạo thành mạch kín ba pha.</li><li>Tải ba pha có thể nối hình sao hoặc hình tam giác tùy theo yêu cầu sử dụng.</li><li>Tải ba pha đối xứng là tải có các pha giống nhau về tính chất và trị số trở kháng.</li></ul>"
+      },
+      {
+        "heading": "3. Quan hệ giữa đại lượng dây và pha",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Nối hình sao (Y):</b> U<sub>d</sub> = √3U<sub>p</sub>; I<sub>d</sub> = I<sub>p</sub>.</li><li><b>Nối hình tam giác (Δ):</b> U<sub>d</sub> = U<sub>p</sub>; I<sub>d</sub> = √3I<sub>p</sub>.</li><li>Trong đó: U<sub>d</sub>, I<sub>d</sub> là điện áp dây và dòng điện dây; U<sub>p</sub>, I<sub>p</sub> là điện áp pha và dòng điện pha.</li></ul>"
       }
     ]
   },
@@ -39,11 +55,19 @@
     "id": "bai-04",
     "chapter": "Công nghệ 12 • Điện – Điện tử",
     "title": "Bài 4. HỆ THỐNG ĐIỆN QUỐC GIA",
-    "summary": "Tóm tắt trọng tâm được hệ thống hóa từ các câu hỏi và đáp án trong tài liệu ôn tập; không phải phần lý thuyết nguyên văn riêng của sách giáo khoa.",
+    "summary": "Hệ thống điện quốc gia có nhiệm vụ sản xuất, truyền tải, phân phối và cung cấp điện năng đến các hộ tiêu thụ trên phạm vi cả nước.",
     "blocks": [
       {
-        "heading": "Kiến thức trọng tâm rút ra từ ngân hàng câu hỏi",
-        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Hệ thống điện quốc gia gồm các thành phần chính nào? — Nguồn điện, lưới điện, tải tiêu thụ.</li><li>Nguồn điện trong hệ thống điện quốc gia có chức năng gì? — Sản xuất và cung cấp điện năng.</li><li>Lưới điện có vai trò chính là — truyền tải và phân phối điện năng.</li><li>Tải tiêu thụ điện gồm: — hộ gia đình, công nghiệp, thương mại.</li><li>Điện áp nào thuộc lưới điện trung áp? — 6 kV – 22 kV.</li><li>Điện áp 110 kV thuộc loại lưới điện nào? — Cao áp.</li><li>Trạm biến áp có chức năng chính là — biến đổi điện áp.</li><li>Tải tiêu thụ điện gia đình thường sử dụng điện áp — 0,4 kV.</li></ul>"
+        "heading": "1. Cấu trúc hệ thống điện quốc gia",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Nguồn điện:</b> các nhà máy điện sản xuất điện năng.</li><li><b>Lưới điện:</b> gồm đường dây truyền tải, phân phối và các trạm biến áp.</li><li><b>Phụ tải điện:</b> các hộ tiêu thụ điện như nhà máy, cơ sở sản xuất và hộ gia đình.</li><li>Các bộ phận được liên kết với nhau để truyền tải điện năng từ nguồn đến nơi sử dụng.</li></ul>"
+      },
+      {
+        "heading": "2. Lưới điện và trạm biến áp",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Lưới điện có nhiệm vụ truyền tải và phân phối điện năng đến các khu vực tiêu thụ.</li><li>Điện áp được nâng cao khi truyền tải đường dài nhằm giảm dòng điện và hạn chế tổn thất công suất trên đường dây.</li><li>Trạm biến áp dùng máy biến áp để thay đổi cấp điện áp phù hợp với quá trình truyền tải, phân phối và sử dụng.</li><li>Lưới điện được phân cấp để thuận lợi cho quản lí, vận hành và bảo vệ hệ thống.</li></ul>"
+      },
+      {
+        "heading": "3. Yêu cầu đối với hệ thống điện quốc gia",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Bảo đảm cung cấp điện liên tục, ổn định và đáp ứng nhu cầu phụ tải.</li><li>Đảm bảo chất lượng điện năng, an toàn cho người và thiết bị.</li><li>Vận hành hợp lí, giảm tổn thất điện năng và nâng cao hiệu quả kinh tế.</li><li>Hệ thống cần được giám sát, điều độ và phối hợp vận hành giữa các nguồn điện, lưới điện.</li></ul>"
       }
     ]
   },
@@ -51,11 +75,19 @@
     "id": "bai-05",
     "chapter": "Công nghệ 12 • Điện – Điện tử",
     "title": "Bài 5. SẢN XUẤT ĐIỆN NĂNG",
-    "summary": "Tóm tắt trọng tâm được hệ thống hóa từ các câu hỏi và đáp án trong tài liệu ôn tập; không phải phần lý thuyết nguyên văn riêng của sách giáo khoa.",
+    "summary": "Điện năng được sản xuất bằng cách chuyển hóa các dạng năng lượng khác thành điện năng thông qua các nhà máy điện hoặc thiết bị phát điện.",
     "blocks": [
       {
-        "heading": "Kiến thức trọng tâm rút ra từ ngân hàng câu hỏi",
-        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Sản xuất điện năng là quá trình — biến đổi các dạng năng lượng khác thành điện năng.</li><li>Thiết bị chính tạo ra điện năng trong nhà máy điện là — máy phát điện.</li><li>Nguồn năng lượng nào sau đây là tái tạo? — Năng lượng gió.</li><li>Nhà máy thủy điện sử dụng năng lượng của — thế năng của nước.</li><li>Nhà máy nhiệt điện chủ yếu sử dụng — nhiên liệu hóa thạch.</li><li>Điện hạt nhân được tạo ra từ — phản ứng phân hạch.</li><li>Điện gió hoạt động dựa trên việc — gió làm quay turbine.</li><li>Điện mặt trời được tạo ra nhờ — hiệu ứng quang điện.</li></ul>"
+        "heading": "1. Các nguồn sản xuất điện năng",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Thủy điện:</b> sử dụng năng lượng của dòng nước để quay turbine kéo máy phát điện.</li><li><b>Nhiệt điện:</b> sử dụng nhiệt năng từ quá trình đốt nhiên liệu để tạo hơi nước hoặc khí làm quay turbine.</li><li><b>Điện hạt nhân:</b> sử dụng năng lượng từ phản ứng hạt nhân để tạo nhiệt, sau đó vận hành turbine và máy phát điện.</li><li><b>Điện gió:</b> sử dụng sức gió làm quay turbine gió nối với máy phát điện.</li><li><b>Điện mặt trời:</b> sử dụng pin quang điện để chuyển đổi năng lượng ánh sáng thành điện năng.</li></ul>"
+      },
+      {
+        "heading": "2. Nguồn năng lượng tái tạo và không tái tạo",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Năng lượng tái tạo:</b> được bổ sung liên tục hoặc có khả năng phục hồi trong tự nhiên, ví dụ năng lượng mặt trời, gió và nước.</li><li><b>Năng lượng không tái tạo:</b> có trữ lượng hữu hạn, ví dụ than đá, dầu mỏ, khí tự nhiên và nhiên liệu hạt nhân.</li><li>Việc lựa chọn nguồn điện cần xét đến điều kiện tự nhiên, hiệu quả kinh tế, khả năng cung cấp và tác động môi trường.</li></ul>"
+      },
+      {
+        "heading": "3. Đặc điểm của hệ thống điện mặt trời",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Pin quang điện chuyển đổi trực tiếp năng lượng ánh sáng thành điện năng một chiều (DC).</li><li>Bộ biến đổi điện (inverter) chuyển điện một chiều thành điện xoay chiều phù hợp với thiết bị sử dụng hoặc lưới điện.</li><li>Hệ thống có thể sử dụng bộ lưu trữ để tích trữ điện năng khi cần thiết.</li><li>Điện mặt trời là nguồn năng lượng tái tạo, nhưng sản lượng phụ thuộc vào điều kiện chiếu sáng và thời tiết.</li></ul>"
       }
     ]
   },
@@ -63,11 +95,19 @@
     "id": "bai-06",
     "chapter": "Công nghệ 12 • Điện – Điện tử",
     "title": "Bài 6. MẠNG ĐIỆN SẢN XUẤT QUY MÔ NHỎ",
-    "summary": "Tóm tắt trọng tâm được hệ thống hóa từ các câu hỏi và đáp án trong tài liệu ôn tập; không phải phần lý thuyết nguyên văn riêng của sách giáo khoa.",
+    "summary": "Mạng điện sản xuất quy mô nhỏ cung cấp điện cho các cơ sở sản xuất có công suất từ vài chục đến vài trăm kilowatt, phục vụ máy móc, thiết bị và chiếu sáng.",
     "blocks": [
       {
-        "heading": "Kiến thức trọng tâm rút ra từ ngân hàng câu hỏi",
-        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Mạng điện sản xuất quy mô nhỏ lấy điện từ — lưới điện phân phối để cung cấp cho tải.</li><li>Điện áp sử dụng phổ biến trong mạng điện sản xuất quy mô nhỏ là — 380/220V ba pha.</li><li>Thiết bị có nhiệm vụ phân phối điện đến các tủ nhánh là — tủ điện phân phối tổng.</li><li>Thành phần không thuộc mạng điện sản xuất quy mô nhỏ là — ắc quy xe điện.</li><li>Dây cáp điện trong mạng điện có chức năng — truyền tải điện năng.</li><li>Tủ điện chiếu sáng dùng để — cấp điện cho hệ thống chiếu sáng.</li><li>Tủ điện động lực cấp điện trực tiếp cho — máy móc sản xuất.</li><li>Trạm biến áp trong mạng điện có nhiệm vụ — hạ áp xuống 380/220V.</li></ul>"
+        "heading": "1. Đặc điểm và nhiệm vụ",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Mạng điện nhận điện từ lưới điện phân phối thông qua trạm biến áp hoặc nguồn cấp phù hợp.</li><li>Cấp điện cho các thiết bị động lực như động cơ điện, máy sản xuất và các thiết bị chiếu sáng.</li><li>Điện áp sử dụng có thể là 380/220 V đối với mạng điện hạ áp ba pha.</li><li>Hệ thống cần bảo đảm cung cấp điện ổn định, an toàn và phù hợp với đặc điểm phụ tải.</li></ul>"
+      },
+      {
+        "heading": "2. Các bộ phận chính",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Trạm biến áp:</b> biến đổi điện áp phù hợp với mạng điện sản xuất.</li><li><b>Tủ phân phối điện tổng:</b> tiếp nhận và phân phối điện đến các nhánh.</li><li><b>Tủ phân phối nhánh:</b> cấp điện cho từng khu vực hoặc nhóm phụ tải.</li><li><b>Tủ điều khiển động cơ:</b> điều khiển và bảo vệ các động cơ điện.</li><li><b>Tủ chiếu sáng:</b> cấp điện cho hệ thống chiếu sáng.</li><li><b>Đường dây và cáp điện:</b> truyền dẫn điện năng giữa các bộ phận.</li></ul>"
+      },
+      {
+        "heading": "3. Yêu cầu khi tổ chức mạng điện",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Phân chia hợp lí giữa phụ tải động lực và phụ tải chiếu sáng.</li><li>Lựa chọn dây dẫn, thiết bị đóng cắt và bảo vệ phù hợp với công suất phụ tải.</li><li>Bố trí hệ thống thuận tiện cho vận hành, kiểm tra và sửa chữa.</li><li>Đảm bảo an toàn điện và hạn chế tổn thất điện năng.</li></ul>"
       }
     ]
   },
@@ -75,11 +115,19 @@
     "id": "bai-07",
     "chapter": "Công nghệ 12 • Điện – Điện tử",
     "title": "Bài 7. MẠNG ĐIỆN HẠ ÁP DÙNG TRONG SINH HOẠT",
-    "summary": "Tóm tắt trọng tâm được hệ thống hóa từ các câu hỏi và đáp án trong tài liệu ôn tập; không phải phần lý thuyết nguyên văn riêng của sách giáo khoa.",
+    "summary": "Mạng điện hạ áp dùng trong sinh hoạt có nhiệm vụ phân phối điện năng từ lưới điện phân phối đến các hộ gia đình và phụ tải dân dụng.",
     "blocks": [
       {
-        "heading": "Kiến thức trọng tâm rút ra từ ngân hàng câu hỏi",
-        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Mạng điện hạ áp trong sinh hoạt ở Việt Nam thường có điện áp định mức là — 220V.</li><li>Tần số điện lưới sinh hoạt tại Việt Nam là — 50 Hz.</li><li>Mạng điện hạ áp sinh hoạt thuộc — lưới điện phân phối.</li><li>Trạm biến áp trong mạng điện sinh hoạt có chức năng chính là — hạ điện áp xuống mức sử dụng.</li><li>Công suất tiêu thụ của tải điện trong mạng điện hạ áp dùng trong sinh hoạt của cụm dân cư từ — 50 kW đến 2500 kW.</li><li>Tủ phân phối tổng có nhiệm vụ — nhận điện từ trạm biến áp và phân phối đi các khu vực.</li><li>Thiết bị bảo vệ thường dùng trong tủ điện khu vực là — MCB/MCCB.</li><li>Trong sơ đồ mạng điện sinh hoạt, thiết bị nằm ngay sau lưới điện phân phối là — trạm biến áp.</li></ul>"
+        "heading": "1. Đặc điểm mạng điện hạ áp sinh hoạt",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Mạng điện sinh hoạt thường sử dụng điện áp 220 V một pha hoặc hệ thống ba pha 380/220 V.</li><li>Tần số điện lưới thông dụng là 50 Hz.</li><li>Phụ tải sinh hoạt có công suất tương đối nhỏ, phân bố ở nhiều hộ tiêu thụ và thay đổi theo thời gian.</li><li>Điện năng được truyền từ trạm biến áp phân phối qua lưới hạ áp đến các hộ sử dụng.</li></ul>"
+      },
+      {
+        "heading": "2. Cấu trúc mạng điện",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Trạm biến áp phân phối:</b> hạ điện áp xuống cấp điện áp phù hợp với sinh hoạt.</li><li><b>Lưới điện hạ áp:</b> truyền tải điện đến các khu vực dân cư.</li><li><b>Tủ điện phân phối tổng:</b> phân phối điện cho các nhánh hoặc khu vực.</li><li><b>Tủ điện khu vực:</b> cấp điện cho một nhóm hộ tiêu thụ.</li><li><b>Hộ tiêu thụ:</b> nhận điện và sử dụng cho các thiết bị sinh hoạt.</li></ul>"
+      },
+      {
+        "heading": "3. Yêu cầu của mạng điện sinh hoạt",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Cung cấp điện liên tục, ổn định và phù hợp với nhu cầu sử dụng.</li><li>Hạn chế sụt áp và tổn thất điện năng trên đường dây.</li><li>Đảm bảo khả năng bảo vệ, cô lập sự cố và an toàn cho người sử dụng.</li><li>Phân phối điện hợp lí đến từng khu vực và hộ tiêu thụ.</li></ul>"
       }
     ]
   },
@@ -87,11 +135,19 @@
     "id": "bai-08",
     "chapter": "Công nghệ 12 • Điện – Điện tử",
     "title": "Bài 8. HỆ THỐNG ĐIỆN TRONG GIA ĐÌNH",
-    "summary": "Tóm tắt trọng tâm được hệ thống hóa từ các câu hỏi và đáp án trong tài liệu ôn tập; không phải phần lý thuyết nguyên văn riêng của sách giáo khoa.",
+    "summary": "Hệ thống điện trong gia đình tiếp nhận điện từ mạng điện hạ áp, đo đếm, phân phối và bảo vệ các mạch điện cung cấp cho thiết bị sử dụng.",
     "blocks": [
       {
-        "heading": "Kiến thức trọng tâm rút ra từ ngân hàng câu hỏi",
-        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Hệ thống điện trong gia đình thuộc loại mạng điện nào? — Hạ áp.</li><li>Thiết bị dùng để đo điện năng tiêu thụ trong gia đình là — công tơ điện.</li><li>Aptomat trong hệ thống điện có chức năng chính là — bảo vệ mạch điện.</li><li>Thành phần nào không thuộc hệ thống điện gia đình? — máy biến áp điện lực.</li><li>Tủ điện tổng trong gia đình có nhiệm vụ chính là — phân phối điện cho các tủ điện nhánh.</li><li>Trong sơ đồ hệ thống điện, vai trò của dây dẫn điện dùng để — truyền tải điện năng từ nguồn đến tải tiêu thụ.</li><li>Thông số dòng điện được ghi trên một công tơ điện là 5 (20) A có nghĩa là gì? — Dòng điện định mức của công tơ là 5 A, dòng điện cho phép quá tải tối đa của công tơ là 20 A.</li><li>Aptomat còn được gọi là — cầu dao tự động.</li></ul>"
+        "heading": "1. Cấu trúc hệ thống điện gia đình",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Điện từ lưới điện hạ áp được đưa vào gia đình qua công tơ điện.</li><li>Sau công tơ là thiết bị đóng cắt và bảo vệ tổng.</li><li>Bảng điện hoặc tủ điện phân phối điện đến các mạch nhánh.</li><li>Các mạch nhánh cấp điện cho thiết bị chiếu sáng, ổ cắm và thiết bị điện gia dụng.</li></ul>"
+      },
+      {
+        "heading": "2. Chức năng các bộ phận",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Công tơ điện:</b> đo lượng điện năng tiêu thụ, đơn vị thường dùng là kWh.</li><li><b>Thiết bị đóng cắt và bảo vệ tổng:</b> đóng, ngắt nguồn điện và bảo vệ hệ thống khi có sự cố phù hợp với đặc tính thiết bị.</li><li><b>Bảng điện, tủ điện phân phối:</b> phân chia nguồn điện đến các mạch nhánh.</li><li><b>Dây dẫn điện:</b> truyền điện năng đến các thiết bị.</li><li><b>Công tắc và ổ cắm:</b> điều khiển việc cấp điện và kết nối thiết bị với nguồn điện.</li></ul>"
+      },
+      {
+        "heading": "3. Nguyên tắc tổ chức hệ thống",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Phân chia mạch điện theo chức năng và khu vực sử dụng.</li><li>Lựa chọn dây dẫn, thiết bị đóng cắt và bảo vệ phù hợp với phụ tải.</li><li>Bố trí thiết bị thuận tiện cho sử dụng, kiểm tra và bảo dưỡng.</li><li>Đảm bảo an toàn điện, tránh quá tải và nguy cơ chạm điện.</li></ul>"
       }
     ]
   },
@@ -99,23 +155,39 @@
     "id": "bai-09",
     "chapter": "Công nghệ 12 • Điện – Điện tử",
     "title": "Bài 9. THIẾT BỊ ĐIỆN TRONG HỆ THỐNG ĐIỆN GIA ĐÌNH",
-    "summary": "Tóm tắt trọng tâm được hệ thống hóa từ các câu hỏi và đáp án trong tài liệu ôn tập; không phải phần lý thuyết nguyên văn riêng của sách giáo khoa.",
+    "summary": "Các thiết bị điện trong gia đình thực hiện chức năng đo lường, đóng cắt, bảo vệ, điều khiển và kết nối các thiết bị sử dụng điện.",
     "blocks": [
       {
-        "heading": "Kiến thức trọng tâm rút ra từ ngân hàng câu hỏi",
-        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Công tơ điện trong hệ thống điện gia đình có chức năng chính là gì? — Đo điện năng tiêu thụ.</li><li>Thiết bị nào có chức năng tự động ngắt mạch khi quá tải hoặc ngắn mạch? — Aptomat.</li><li>Cầu dao trong hệ thống điện có chức năng chính là gì? — Đóng cắt thủ công nguồn điện.</li><li>Trong hệ thống điện gia đình, thiết bị nào dưới đây có nhiệm vụ lấy điện từ hệ thống cấp cho tải? — Ổ cắm.</li><li>Ổ cắm điện dùng để làm gì? — kết nối thiết bị điện với nguồn.</li><li>Công tắc điện có chức năng gì? — Đóng cắt mạch điện.</li><li>Đơn vị tính của điện năng tiêu thụ trên công tơ điện là gì? — kWh.</li><li>Thiết bị nào thường được lắp đặt trong tủ điện gia đình để bảo vệ mạch? — Aptomat.</li></ul>"
+        "heading": "1. Các thiết bị điện thông dụng",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Công tơ điện:</b> đo điện năng tiêu thụ của hộ gia đình.</li><li><b>Aptomat (circuit breaker):</b> đóng cắt mạch điện và tự động ngắt khi xuất hiện sự cố như quá tải hoặc ngắn mạch, tùy loại thiết bị.</li><li><b>Cầu chì:</b> bảo vệ mạch điện bằng cách nóng chảy và ngắt mạch khi dòng điện vượt quá giới hạn cho phép.</li><li><b>Công tắc:</b> điều khiển đóng, ngắt mạch điện trong quá trình sử dụng.</li><li><b>Ổ cắm và phích cắm:</b> tạo kết nối giữa nguồn điện và thiết bị sử dụng.</li><li><b>Dây dẫn điện:</b> truyền tải điện năng đến các thiết bị.</li></ul>"
+      },
+      {
+        "heading": "2. Thông số kĩ thuật cần chú ý",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Điện áp định mức (Uđm):</b> điện áp làm việc phù hợp của thiết bị.</li><li><b>Dòng điện định mức (Iđm):</b> dòng điện thiết bị có thể làm việc lâu dài trong điều kiện quy định.</li><li><b>Công suất định mức (Pđm):</b> công suất thiết bị tiêu thụ hoặc cung cấp trong điều kiện định mức.</li><li>Khi lựa chọn thiết bị cần căn cứ vào điện áp, dòng điện, công suất và mục đích sử dụng.</li></ul>"
+      },
+      {
+        "heading": "3. Vai trò của thiết bị bảo vệ",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Hạn chế nguy cơ hư hỏng thiết bị và dây dẫn khi xảy ra sự cố.</li><li>Ngắt mạch khi xuất hiện tình trạng vượt quá giới hạn làm việc cho phép theo đặc tính bảo vệ.</li><li>Góp phần bảo đảm an toàn cho hệ thống điện và người sử dụng.</li></ul>"
       }
     ]
   },
   {
     "id": "bai-10",
     "chapter": "Công nghệ 12 • Điện – Điện tử",
-    "title": "Bài 10. THIẾT KẾ VÀ LẮP ĐẶT MẠCH ĐIỆN ĐIỀU KHIỂN",
-    "summary": "Tóm tắt trọng tâm được hệ thống hóa từ các câu hỏi và đáp án trong tài liệu ôn tập; không phải phần lý thuyết nguyên văn riêng của sách giáo khoa.",
+    "title": "Bài 10. THIẾT KẾ VÀ LẮP ĐẶT MẠCH ĐIỆN ĐIỀU KHIỂN TRONG GIA ĐÌNH",
+    "summary": "Thiết kế mạch điện điều khiển trong gia đình cần xác định yêu cầu sử dụng, xây dựng sơ đồ, lựa chọn thiết bị và kiểm tra sự phù hợp của hệ thống.",
     "blocks": [
       {
-        "heading": "Kiến thức trọng tâm rút ra từ ngân hàng câu hỏi",
-        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Công tắc thường dùng trong mạch điều khiển đèn hai vị trí trong gia đình là loại — công tắc ba cực.</li><li>Mạch điện điều khiển đèn hai vị trí được dùng phổ biến cho mục đích nào? — Điều khiển bật tắt đèn từ hai vị trí.</li><li>Trong sơ đồ nguyên lí, công tắc ba cực có bao nhiêu cực chính? — 3 cực.</li><li>Trong mạch điện điều khiển đèn từ hai vị trí, phần tử dùng để chuyển mạch là loại nào? — Công tắc ba cực.</li><li>Sơ đồ nào thể hiện vị trí lắp đặt thực tế của thiết bị? — Sơ đồ lắp đặt.</li><li>Thiết bị nào dùng để đóng/cắt mạch điện bằng tay? — Công tắc.</li><li>Mục tiêu của sơ đồ nguyên lí là gì? — Thể hiện mối liên hệ giữa các phần tử.</li><li>Khi lắp đặt mạch điện, yếu tố quan trọng nhất là gì? — An toàn điện.</li></ul>"
+        "heading": "1. Yêu cầu thiết kế",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Xác định mục đích và yêu cầu hoạt động của mạch điện.</li><li>Đảm bảo mạch hoạt động đúng chức năng, thuận tiện khi sử dụng.</li><li>Lựa chọn thiết bị và dây dẫn phù hợp với điện áp, dòng điện và phụ tải.</li><li>Đảm bảo tính kinh tế, độ tin cậy và an toàn điện.</li></ul>"
+      },
+      {
+        "heading": "2. Sơ đồ mạch điện",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Sơ đồ nguyên lí:</b> thể hiện mối liên hệ điện và nguyên lí hoạt động giữa các phần tử trong mạch.</li><li><b>Sơ đồ lắp đặt:</b> thể hiện vị trí bố trí thiết bị, đường dây và cách kết nối khi lắp đặt thực tế.</li><li>Sơ đồ nguyên lí giúp hiểu hoạt động của mạch; sơ đồ lắp đặt giúp triển khai bố trí và kết nối thiết bị.</li></ul>"
+      },
+      {
+        "heading": "3. Các bước thiết kế và lắp đặt",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Xác định yêu cầu và chức năng của mạch điện.</li><li>Đề xuất phương án, xây dựng sơ đồ nguyên lí.</li><li>Thiết kế sơ đồ lắp đặt và xác định vị trí các thiết bị.</li><li>Lựa chọn thiết bị, vật liệu và phương án bảo vệ phù hợp.</li><li>Tiến hành lắp đặt, kiểm tra và đánh giá hoạt động theo quy trình an toàn.</li></ul>"
       }
     ]
   },
@@ -123,11 +195,19 @@
     "id": "bai-11",
     "chapter": "Công nghệ 12 • Điện – Điện tử",
     "title": "Bài 11. AN TOÀN ĐIỆN",
-    "summary": "Tóm tắt trọng tâm được hệ thống hóa từ các câu hỏi và đáp án trong tài liệu ôn tập; không phải phần lý thuyết nguyên văn riêng của sách giáo khoa.",
+    "summary": "An toàn điện là yêu cầu quan trọng trong thiết kế, lắp đặt, vận hành và sử dụng điện nhằm phòng tránh tai nạn, bảo vệ con người và thiết bị.",
     "blocks": [
       {
-        "heading": "Kiến thức trọng tâm rút ra từ ngân hàng câu hỏi",
-        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>An toàn điện được hiểu là — hệ thống quy định, quy tắc và kĩ năng nhằm đảm bảo an toàn cho người và thiết bị điện.</li><li>Biện pháp cơ bản khi sửa chữa điện là — ngắt nguồn điện trước khi thao tác.</li><li>Dụng cụ dùng để kiểm tra có điện hay không là — bút thử điện.</li><li>Hệ thống nối đất có tác dụng — bảo vệ người khỏi điện giật khi rò điện.</li><li>Thiết bị có chức năng tự động ngắt khi quá tải là — aptomat.</li><li>Nguyên nhân phổ biến gây tai nạn điện là — chạm trực tiếp vào phần mang điện.</li><li>Dụng cụ bảo hộ điện gồm — găng tay cách điện.</li><li>Khi có sự cố điện, việc đầu tiên cần làm là — ngắt nguồn điện.</li></ul>"
+        "heading": "1. Nguy cơ mất an toàn điện",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Tiếp xúc trực tiếp:</b> cơ thể tiếp xúc với phần mang điện.</li><li><b>Tiếp xúc gián tiếp:</b> chạm vào phần kim loại của thiết bị bị nhiễm điện do hỏng cách điện.</li><li>Rò điện, dây dẫn hư hỏng, thiết bị quá tải hoặc sử dụng điện trong môi trường không phù hợp đều có thể gây nguy hiểm.</li><li>Vi phạm khoảng cách an toàn với đường dây và thiết bị điện cũng có thể dẫn đến tai nạn.</li></ul>"
+      },
+      {
+        "heading": "2. Biện pháp phòng tránh",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Sử dụng dây dẫn và thiết bị có lớp cách điện phù hợp, không dùng thiết bị hư hỏng.</li><li>Lắp đặt thiết bị bảo vệ như cầu chì, aptomat và thiết bị chống dòng rò phù hợp.</li><li>Nối đất bảo vệ cho các thiết bị có yêu cầu nối đất.</li><li>Không chạm vào thiết bị điện khi tay ướt hoặc đứng ở nơi ẩm ướt.</li><li>Tuân thủ khoảng cách an toàn và sử dụng phương tiện bảo hộ phù hợp khi làm việc với điện.</li></ul>"
+      },
+      {
+        "heading": "3. Nguyên tắc khi xảy ra sự cố điện",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Ưu tiên ngắt nguồn điện bằng thiết bị đóng cắt an toàn khi có thể thực hiện mà không gây nguy hiểm.</li><li>Không chạm trực tiếp vào người hoặc vật đang có khả năng mang điện.</li><li>Không đến gần dây điện bị đứt rơi hoặc khu vực có nguy cơ rò điện.</li><li>Báo cho người có chuyên môn hoặc lực lượng hỗ trợ xử lí sự cố.</li><li>Trước khi sửa chữa phải bảo đảm nguồn điện đã được cô lập và kiểm tra tình trạng không còn điện theo quy trình chuyên môn.</li></ul>"
       }
     ]
   },
@@ -135,11 +215,19 @@
     "id": "bai-12",
     "chapter": "Công nghệ 12 • Điện – Điện tử",
     "title": "Bài 12. TIẾT KIỆM ĐIỆN NĂNG",
-    "summary": "Tóm tắt trọng tâm được hệ thống hóa từ các câu hỏi và đáp án trong tài liệu ôn tập; không phải phần lý thuyết nguyên văn riêng của sách giáo khoa.",
+    "summary": "Tiết kiệm điện năng là sử dụng điện hợp lí, giảm hao phí trong truyền tải và tiêu thụ nhưng vẫn đáp ứng nhu cầu sinh hoạt và sản xuất.",
     "blocks": [
       {
-        "heading": "Kiến thức trọng tâm rút ra từ ngân hàng câu hỏi",
-        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Tiết kiệm điện năng là gì? — Giảm tổn thất điện năng trong truyền tải, phân phối và sử dụng điện.</li><li>Thiết bị nào sau đây giúp tiết kiệm điện năng hơn trong chiếu sáng? — Bóng đèn LED.</li><li>Nhãn năng lượng trên thiết bị điện dùng để — đánh giá mức tiêu thụ điện năng.</li><li>Biện pháp tiết kiệm điện trong sử dụng là — Tắt thiết bị khi không sử dụng.</li><li>Thiết bị nào sau đây giúp tiết kiệm điện trong gia đình? — Tủ lạnh có nhãn năng lượng cao.</li><li>Một biện pháp tiết kiệm điện trong thiết kế là — thiết kế hệ thống điện hợp lí.</li><li>Thiết bị nào sau đây tiết kiệm điện hơn? — Máy lạnh inverter.</li><li>Hành vi nào không tiết kiệm điện? — Bật máy lạnh khi không có người.</li></ul>"
+        "heading": "1. Ý nghĩa của tiết kiệm điện năng",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Giảm chi phí sử dụng điện cho gia đình và cơ sở sản xuất.</li><li>Giảm áp lực cung cấp điện và hạn chế tổn thất năng lượng.</li><li>Góp phần tiết kiệm tài nguyên, giảm tác động tiêu cực đến môi trường.</li><li>Nâng cao hiệu quả sử dụng năng lượng và phát triển bền vững.</li></ul>"
+      },
+      {
+        "heading": "2. Biện pháp tiết kiệm điện",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Sử dụng thiết bị có hiệu suất cao, phù hợp với nhu cầu; ưu tiên thiết bị có nhãn năng lượng tốt.</li><li>Sử dụng đèn LED và tận dụng ánh sáng, thông gió tự nhiên khi phù hợp.</li><li>Tắt thiết bị khi không sử dụng, tránh để thiết bị hoạt động không cần thiết.</li><li>Sử dụng điều hòa và các thiết bị gia dụng đúng chế độ, đúng công suất.</li><li>Kiểm tra, bảo dưỡng thiết bị định kì để duy trì hiệu suất làm việc.</li></ul>"
+      },
+      {
+        "heading": "3. Giảm tổn thất điện năng",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Thiết kế và lựa chọn dây dẫn có tiết diện phù hợp với dòng điện tải.</li><li>Hạn chế chiều dài đường dây không cần thiết và các mối nối không bảo đảm chất lượng.</li><li>Phân phối phụ tải hợp lí, vận hành thiết bị đúng chế độ.</li><li>Sử dụng thiết bị có hiệu suất cao và duy trì hệ thống điện trong tình trạng tốt.</li></ul>"
       }
     ]
   },
@@ -147,11 +235,19 @@
     "id": "bai-13",
     "chapter": "Công nghệ 12 • Điện – Điện tử",
     "title": "Bài 13. KHÁI QUÁT VỀ KĨ THUẬT ĐIỆN TỬ",
-    "summary": "Tóm tắt trọng tâm được hệ thống hóa từ các câu hỏi và đáp án trong tài liệu ôn tập; không phải phần lý thuyết nguyên văn riêng của sách giáo khoa.",
+    "summary": "Kĩ thuật điện tử là lĩnh vực nghiên cứu, thiết kế, chế tạo và ứng dụng các linh kiện, mạch và thiết bị điện tử để xử lí, điều khiển và truyền tải tín hiệu.",
     "blocks": [
       {
-        "heading": "Kiến thức trọng tâm rút ra từ ngân hàng câu hỏi",
-        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Kĩ thuật điện tử là lĩnh vực nghiên cứu chủ yếu liên quan đến nội dung nào sau đây? — Thiết kế, chế tạo và ứng dụng linh kiện, mạch điện tử.</li><li>Quan sát hình dưới đây, thiết bị nào thuộc kĩ thuật điện tử? — Máy tính cầm tay (hình 2).</li><li>Kĩ thuật điện tử được ứng dụng rộng rãi trong lĩnh vực nào? — Trong nhiều lĩnh vực sản xuất và đời sống.</li><li>Năm 1904, John Ambrose Fleming được biết đến với phát minh nào? — Ống chân không hai cực (van điện tử).</li><li>Kĩ thuật điện tử thuộc lĩnh vực công nghệ nào? — Công nghệ kĩ thuật.</li><li>Trong hệ thống tưới cây hẹn giờ (hình bên dưới), bộ phận nào đóng vai trò điều khiển? — Bộ điều khiển hẹn giờ.</li><li>Trong dây chuyền đóng gói sản phẩm tự động bên dưới, thiết bị điện tử có vai trò gì? — Điều khiển và tự động hóa sản xuất.</li><li>Kĩ thuật điện tử hiện đại chủ yếu dựa trên thành phần nào? — Linh kiện điện tử bán dẫn.</li></ul>"
+        "heading": "1. Khái niệm và đối tượng của kĩ thuật điện tử",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Kĩ thuật điện tử thuộc lĩnh vực công nghệ kĩ thuật, sử dụng các linh kiện và mạch điện tử để thực hiện những chức năng xử lí, điều khiển và truyền thông tin.</li><li>Đối tượng nghiên cứu gồm linh kiện điện tử, mạch điện tử, vi mạch và các thiết bị điện tử.</li><li>Các hoạt động chính gồm nghiên cứu, thiết kế, chế tạo, lắp đặt, vận hành và bảo dưỡng thiết bị điện tử.</li></ul>"
+      },
+      {
+        "heading": "2. Vai trò và ứng dụng",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Sản xuất công nghiệp:</b> điều khiển tự động, robot công nghiệp, máy CNC và dây chuyền sản xuất.</li><li><b>Thông tin liên lạc:</b> thiết bị viễn thông, truyền hình, mạng máy tính và hệ thống truyền dữ liệu.</li><li><b>Đời sống:</b> thiết bị điện tử gia dụng, nhà thông minh và hệ thống giám sát.</li><li><b>Y tế:</b> thiết bị chẩn đoán, theo dõi và hỗ trợ điều trị.</li><li><b>Giao thông:</b> hệ thống điều khiển, giám sát và quản lí giao thông thông minh.</li></ul>"
+      },
+      {
+        "heading": "3. Xu hướng phát triển",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Tăng cường tự động hóa và ứng dụng robot trong sản xuất.</li><li>Phát triển vi mạch, thiết bị thông minh và hệ thống nhúng.</li><li>Ứng dụng công nghệ số, Internet vạn vật (IoT) và trí tuệ nhân tạo (AI).</li><li>Tăng khả năng kết nối, giám sát và điều khiển các hệ thống theo thời gian thực.</li></ul>"
       }
     ]
   },
@@ -159,11 +255,19 @@
     "id": "bai-14",
     "chapter": "Công nghệ 12 • Điện – Điện tử",
     "title": "Bài 14. NGÀNH NGHỀ VÀ DỊCH VỤ TRONG LĨNH VỰC KĨ THUẬT ĐIỆN TỬ",
-    "summary": "Tóm tắt trọng tâm được hệ thống hóa từ các câu hỏi và đáp án trong tài liệu ôn tập; không phải phần lý thuyết nguyên văn riêng của sách giáo khoa.",
+    "summary": "Lĩnh vực kĩ thuật điện tử có nhiều ngành nghề và dịch vụ liên quan đến nghiên cứu, thiết kế, sản xuất, lắp đặt, vận hành, bảo dưỡng và sửa chữa thiết bị điện tử.",
     "blocks": [
       {
-        "heading": "Kiến thức trọng tâm rút ra từ ngân hàng câu hỏi",
-        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Kĩ thuật điện tử gồm các hoạt động chính nào sau đây? — Thiết kế, chế tạo, lắp đặt, vận hành và bảo dưỡng thiết bị điện tử.</li><li>Một trong các nhóm ngành nghề thuộc lĩnh vực kĩ thuật điện tử là — ngành thiết kế thiết bị điện tử.</li><li>Người thực hiện thiết kế mạch PCB thuộc nhóm nghề nào? — Thiết kế thiết bị điện tử.</li><li>Nghề sản xuất thiết bị điện tử thường làm việc trong môi trường nào? — Nhà máy, dây chuyền sản xuất.</li><li>Nghề lắp đặt thiết bị điện tử có nhiệm vụ chính là — lắp đặt và kết nối thiết bị điện tử.</li><li>Nghề vận hành thiết bị điện tử liên quan đến — điều khiển và giám sát hệ thống.</li><li>Nghề bảo dưỡng thiết bị điện tử có nhiệm vụ — sửa chữa và duy trì hoạt động thiết bị.</li><li>Một dịch vụ phổ biến ứng dụng kĩ thuật điện tử là — dịch vụ viễn thông.</li></ul>"
+        "heading": "1. Các nhóm ngành nghề",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li><b>Nghiên cứu và thiết kế:</b> nghiên cứu linh kiện, mạch điện tử, thiết bị và hệ thống điện tử; thiết kế mạch in PCB.</li><li><b>Sản xuất và lắp ráp:</b> chế tạo linh kiện, lắp ráp bảng mạch và thiết bị điện tử.</li><li><b>Lắp đặt:</b> lắp đặt thiết bị, hệ thống điều khiển và hệ thống điện tử chuyên dụng.</li><li><b>Vận hành:</b> theo dõi, điều khiển và bảo đảm thiết bị hoạt động đúng yêu cầu.</li><li><b>Bảo dưỡng và sửa chữa:</b> kiểm tra, phát hiện lỗi, thay thế linh kiện và khôi phục hoạt động của thiết bị.</li></ul>"
+      },
+      {
+        "heading": "2. Dịch vụ trong lĩnh vực kĩ thuật điện tử",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Dịch vụ viễn thông và truyền thông tin qua các hệ thống điện tử.</li><li>Dịch vụ lắp đặt, bảo trì và sửa chữa thiết bị điện tử.</li><li>Dịch vụ điện tử trong lĩnh vực tài chính, giáo dục, y tế và giao thông.</li><li>Dịch vụ tư vấn, thiết kế, tích hợp và vận hành các hệ thống điện tử.</li></ul>"
+      },
+      {
+        "heading": "3. Yêu cầu đối với người lao động",
+        "content": "<ul class=\"list-disc pl-5 space-y-1\"><li>Có kiến thức về linh kiện, mạch điện tử, thiết bị và hệ thống điện tử.</li><li>Biết đọc sơ đồ mạch, sử dụng dụng cụ đo và thiết bị kiểm tra.</li><li>Có kĩ năng phân tích, phát hiện và xử lí lỗi kĩ thuật.</li><li>Cẩn thận, chính xác, có khả năng làm việc nhóm và tuân thủ quy định an toàn.</li><li>Thường xuyên cập nhật công nghệ mới để đáp ứng yêu cầu nghề nghiệp.</li></ul>"
       }
     ]
   }
