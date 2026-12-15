@@ -119,6 +119,32 @@
       border: 1px solid var(--border-color);
       transition: background-color 0.15s, border-color 0.15s;
     }
+    .answer-correct {
+      background: rgba(22, 163, 74, .17) !important;
+      border: 1.5px solid #16a34a !important;
+      color: #166534 !important;
+      font-weight: 800 !important;
+    }
+    .answer-wrong {
+      background: rgba(220, 38, 38, .16) !important;
+      border: 1.5px solid #dc2626 !important;
+      color: #991b1b !important;
+      font-weight: 800 !important;
+    }
+    .answer-neutral {
+      background-color: var(--sub-bg-color) !important;
+      border: 1px solid var(--border-color) !important;
+    }
+    html.theme-dark .answer-correct { color: #86efac !important; }
+    html.theme-dark .answer-wrong { color: #fca5a5 !important; }
+    #answer-mode-settings-panel { max-width: 100%; }
+    #answer-mode-settings-panel label { min-width: 0; }
+    @media (max-width: 639px) {
+      #main-header .header-brand-badge { width: 38px; height: 38px; border-radius: 13px; }
+      #answer-mode-settings-btn { width: 100%; justify-content: center; }
+      #section-practice .custom-box { min-width: 0; }
+      #section-practice .main-mode-btn { min-width: 0; }
+    }
 
     @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     .disc-spin { animation: spinSlow 7s linear infinite; }
@@ -723,7 +749,7 @@
       <div class="flex items-center justify-between gap-2.5">
         <!-- Logo & Thương hiệu -->
         <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
-          <div class="header-brand-badge w-10 h-10 rounded-2xl text-white font-extrabold flex items-center justify-center text-lg shrink-0 select-none">⚙️</div>
+          <a href="https://riwiku.github.io/Trang-chu/" class="header-brand-badge w-10 h-10 rounded-2xl text-white font-extrabold flex items-center justify-center text-lg shrink-0 select-none" aria-label="Về trang chủ" title="Về trang chủ">⌂</a>
           <div class="min-w-0">
             <div class="flex items-center gap-1.5">
               <h1 class="font-black text-sm sm:text-base tracking-tight truncate">Công Nghệ 12</h1>
@@ -805,6 +831,10 @@
           <button onclick="toggleMobileTools()" class="text-[11px] font-bold opacity-75 hover:opacity-100">Thu gọn ▴</button>
         </div>
         <div class="grid grid-cols-3 gap-2">
+          <a href="https://riwiku.github.io/Trang-chu/" class="mobile-drawer-card">
+            <span class="w-8 h-8 rounded-xl bg-emerald-600/15 text-emerald-700 dark:text-emerald-300 flex items-center justify-center text-base">⌂</span>
+            <span class="text-[11.5px] font-extrabold">Trang chủ</span>
+          </a>
           <button onclick="toggleMobileTools(); openModal('modal-data')" class="mobile-drawer-card">
             <span class="w-8 h-8 rounded-xl bg-fuchsia-600/15 text-fuchsia-700 dark:text-fuchsia-300 flex items-center justify-center text-base">🔄</span>
             <span class="text-[11.5px] font-extrabold">Dữ liệu</span>
@@ -904,6 +934,9 @@
               <span>🏷️ Hiện nhãn độ khó</span>
             </label>
             <span class="opacity-30 hidden sm:inline">|</span>
+            <button type="button" onclick="toggleAnswerModeSettings()" id="answer-mode-settings-btn" class="px-3 py-1.5 rounded-xl border font-extrabold text-xs bg-emerald-600/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/30 hover:bg-emerald-600/15">
+              ⚙️ Tùy chỉnh cách hiện đáp án
+            </button>
             <div class="flex items-center gap-1.5">
               <span class="font-extrabold text-violet-600 dark:text-violet-400">⏱️ Thời gian:</span>
               <select id="exam-duration-select" class="px-2.5 py-1.5 rounded-xl inner-content-box font-extrabold">
@@ -914,6 +947,19 @@
               </select>
             </div>
           </div>
+        </div>
+
+        <div id="answer-mode-settings-panel" class="hidden mt-3 p-3 sm:p-4 rounded-xl border space-y-2" style="background:var(--sub-bg-color);border-color:var(--border-color)">
+          <div class="font-extrabold text-sm">⚙️ Cách hiển thị kết quả khi làm bài</div>
+          <label class="flex items-start gap-2.5 p-2.5 rounded-xl border cursor-pointer" style="border-color:var(--border-color)">
+            <input type="radio" name="answer-feedback-mode" value="immediate" class="mt-1 accent-emerald-600" onchange="setAnswerFeedbackMode(this.value)">
+            <span><b class="text-sm">Hiện đáp án ngay sau khi chọn</b><span class="block text-xs opacity-75 mt-0.5">Tô xanh đáp án đúng, tô đỏ lựa chọn sai và hiển thị giải thích cho câu đã trả lời.</span></span>
+          </label>
+          <label class="flex items-start gap-2.5 p-2.5 rounded-xl border cursor-pointer" style="border-color:var(--border-color)">
+            <input type="radio" name="answer-feedback-mode" value="after-submit" class="mt-1 accent-emerald-600" onchange="setAnswerFeedbackMode(this.value)">
+            <span><b class="text-sm">Ẩn đáp án đến khi nộp đề</b><span class="block text-xs opacity-75 mt-0.5">Trong lúc làm bài không tiết lộ đáp án. Khi nộp, chỉ báo câu đúng/sai, không mở đáp án chuẩn và lời giải.</span></span>
+          </label>
+          <p id="answer-mode-settings-note" class="text-[11px] opacity-70">Thiết lập được lưu trên thiết bị này và áp dụng cho cả đề cụ thể lẫn đề tự tạo.</p>
         </div>
 
         <!-- CHẾ ĐỘ A: ĐỀ CỤ THỂ TỪ EXAMS.JSON -->
@@ -1975,6 +2021,7 @@
       genScopeMode: 'custom',         // 'single' | 'custom' | 'thpt'
       genDiffMode: 'quick',           // 'quick' | 'matrix'
       showLevelBadgeDuringTest: true,
+      answerFeedbackMode: localStorage.getItem('cn12_answer_feedback_mode') || 'immediate',
       specificExam: null,
       generatedExam: null,
       inlineStartTime: Date.now(),
@@ -3101,6 +3148,35 @@
       }
     }
 
+    function toggleAnswerModeSettings() {
+      const panel = document.getElementById('answer-mode-settings-panel');
+      if (!panel) return;
+      panel.classList.toggle('hidden');
+      syncAnswerModeSettingsUI();
+    }
+
+    function syncAnswerModeSettingsUI() {
+      document.querySelectorAll('input[name="answer-feedback-mode"]').forEach(el => {
+        el.checked = el.value === state.answerFeedbackMode;
+      });
+      const btn = document.getElementById('answer-mode-settings-btn');
+      if (btn) btn.textContent = state.answerFeedbackMode === 'immediate'
+        ? '⚙️ Cách hiện đáp án: Ngay sau khi chọn'
+        : '⚙️ Cách hiện đáp án: Khi nộp đề';
+    }
+
+    function setAnswerFeedbackMode(mode) {
+      if (!['immediate', 'after-submit'].includes(mode)) return;
+      state.answerFeedbackMode = mode;
+      localStorage.setItem('cn12_answer_feedback_mode', mode);
+      syncAnswerModeSettingsUI();
+      if (state.isExamRoom) renderExamRoom();
+      else renderPracticeView();
+      showToast(mode === 'immediate'
+        ? '✓ Đã bật chế độ hiện đáp án ngay sau khi chọn.'
+        : '✓ Đã bật chế độ ẩn đáp án đến khi nộp đề.');
+    }
+
     function renderPracticeView() {
       const isSpec = state.practiceMode === 'specific';
       const ex = getDisplayedPracticeExam();
@@ -3173,7 +3249,7 @@
     function submitInlinePracticeExam() {
       const ex = getDisplayedPracticeExam();
       if (!ex) return;
-      customConfirm('📩 Nộp bài & Chấm điểm', 'Xác nhận nộp bài để chấm điểm chính thức, mở khóa toàn bộ đáp án và xem Báo cáo Tổng kết?', () => {
+      customConfirm('📩 Nộp bài & Chấm điểm', 'Xác nhận nộp bài để chấm điểm chính thức và xem Báo cáo Tổng kết?', () => {
         const elapsed = state.inlineStartTime ? Math.max(1, Math.floor((Date.now() - state.inlineStartTime) / 1000)) : 0;
         const { score } = calculateExamScore(ex);
         state.submittedExams[ex.id] = {
@@ -3243,8 +3319,8 @@
         let btnCls = 'inner-content-box hover:border-violet-600 font-semibold';
         if (isSubmitted) {
           btnCls = isQuestionCorrect(q)
-            ? 'bg-fuchsia-600 text-white border-fuchsia-600 font-extrabold'
-            : 'bg-rose-600 text-white border-rose-600 font-extrabold';
+            ? 'bg-green-600 text-white border-green-600 font-extrabold'
+            : 'bg-red-600 text-white border-red-600 font-extrabold';
         } else if (done) {
           btnCls = 'bg-fuchsia-600 text-white border-fuchsia-600 font-extrabold';
         }
@@ -3400,7 +3476,7 @@
         const isCur = idx === state.roomCurrentIdx;
         let cls = 'border hover:border-violet-500 font-semibold';
         if (isSubmitted) {
-          cls = right ? 'bg-fuchsia-600 text-white border-fuchsia-600 font-extrabold' : 'bg-rose-600 text-white border-rose-600 font-extrabold';
+          cls = right ? 'bg-green-600 text-white border-green-600 font-extrabold' : 'bg-red-600 text-white border-red-600 font-extrabold';
         } else if (flagged) {
           cls = 'bg-pink-500 text-white border-pink-500 font-extrabold';
         } else if (done) {
@@ -3431,7 +3507,7 @@
       if (isSubmitted) {
         const sub = state.submittedExams[ex.id];
         banner.classList.remove('hidden');
-        document.getElementById('er-submitted-score-text').textContent = `Điểm quy đổi: ${sub.score.toFixed(2)}/10 • Đáp án đúng/sai và giải thích đã mở khóa bên dưới.`;
+        document.getElementById('er-submitted-score-text').textContent = `Điểm quy đổi: ${sub.score.toFixed(2)}/10 • Kết quả từng câu được hiển thị bên dưới.`;
       } else {
         banner.classList.add('hidden');
       }
@@ -3458,7 +3534,7 @@
     }
 
     function confirmSubmitExamRoom() {
-      customConfirm('📩 Nộp bài & Kết thúc', 'Sau khi nộp bài, hệ thống sẽ chấm điểm và mở khóa đáp án chi tiết. Xác nhận nộp?', () => finishExamRoom(false));
+      customConfirm('📩 Nộp bài & Kết thúc', 'Sau khi nộp bài, hệ thống sẽ chấm điểm và hiển thị kết quả theo chế độ đáp án đã chọn. Xác nhận nộp?', () => finishExamRoom(false));
     }
 
     function finishExamRoom(autoTimeout) {
@@ -3537,7 +3613,13 @@
       const boxId = `q-${q.id}`;
       const lessonLabel = q.lessonName || appData.theory.find(t => t.id === q.lessonId)?.title?.split(':')[0] || 'Công nghệ 12';
       const flagged = !!state.flaggedQuestions[q.id];
-      const showKey = isSubmitted;
+      const immediate = state.answerFeedbackMode === 'immediate';
+      const answered = isQuestionAnswered(q);
+      const hasAnyResponse = q._part === 2
+        ? Object.keys(state.userAnswers[q.id] || {}).length > 0
+        : answered;
+      const showKey = immediate && hasAnyResponse;
+      const showResultOnly = isSubmitted && (!immediate || !hasAnyResponse);
       const showLevel = isSubmitted || state.showLevelBadgeDuringTest;
       const lvMeta = getLevelMeta(q.level);
 
@@ -3556,8 +3638,11 @@
           ${isRoom ? `<button onclick="toggleFlagQuestion('${q.id}')" class="px-2.5 py-1 rounded-lg border text-xs font-bold ${flagged ? 'bg-pink-500 text-white border-pink-500' : 'inner-content-box'}">${flagged ? '⭐ Đã đánh dấu' : '☆ Đánh dấu'}</button>` : ''}
         </div>`;
 
+      const resultBadge = (correct) => `<div class="text-xs font-extrabold ${correct ? 'text-green-700 dark:text-green-300' : 'text-red-700 dark:text-red-300'}">${correct ? '✓ Chính xác' : '✕ Chưa chính xác'}</div>`;
+
       if (q._part === 1) {
         const userVal = state.userAnswers[q.id];
+        const correct = userVal === q.ans;
         return `
           <div id="${cardId}" data-box-id="${boxId}" class="custom-box p-4 sm:p-5 space-y-3">
             <button class="box-paint-btn" onclick="openBoxCustomizer('${boxId}')" title="Tùy chỉnh khung câu hỏi này">🎨</button>
@@ -3568,25 +3653,27 @@
                 const letter = ['A', 'B', 'C', 'D'][idx];
                 let cls = 'sub-opt-btn hover:border-violet-600/60';
                 if (showKey) {
-                  if (idx === q.ans) cls = 'bg-fuchsia-600/25 border-fuchsia-600 font-bold text-fuchsia-800 dark:text-fuchsia-300';
-                  else if (idx === userVal && userVal !== q.ans) cls = 'bg-rose-600/25 border-rose-600 text-rose-800 dark:text-rose-300';
+                  if (idx === q.ans) cls = 'answer-correct';
+                  else if (idx === userVal && !correct) cls = 'answer-wrong';
                 } else if (idx === userVal) {
                   cls = 'bg-pink-500/25 border-pink-600 font-bold';
                 }
                 return `
-                  <button onclick="handleSelectPart1('${q.id}', ${idx})" class="w-full text-left p-3 rounded-xl text-xs sm:text-sm transition flex items-start gap-2.5 ${cls}">
+                  <button ${isSubmitted ? 'disabled' : ''} onclick="handleSelectPart1('${q.id}', ${idx})" class="w-full text-left p-3 rounded-xl text-xs sm:text-sm transition flex items-start gap-2.5 ${cls}">
                     <span class="font-extrabold shrink-0">${letter}.</span>
                     <span>${opt}</span>
                   </button>`;
               }).join('')}
             </div>
-            ${showKey ? renderExplanationBlock(q) : ''}
+            ${showKey ? resultBadge(correct) + renderExplanationBlock(q) : (showResultOnly ? resultBadge(correct) : '')}
           </div>`;
       }
 
       if (q._part === 2) {
         const ansObj = state.userAnswers[q.id] || {};
         const stmts = Array.isArray(q.statements) ? q.statements : [];
+        const correctCount = stmts.filter((st, i) => ansObj[i] === st.ans).length;
+        const allCorrect = stmts.length > 0 && correctCount === stmts.length;
         return `
           <div id="${cardId}" data-box-id="${boxId}" class="custom-box p-4 sm:p-5 space-y-3">
             <button class="box-paint-btn" onclick="openBoxCustomizer('${boxId}')" title="Tùy chỉnh khung câu hỏi này">🎨</button>
@@ -3595,35 +3682,39 @@
             <div class="space-y-2">
               ${stmts.map((st, sIdx) => {
                 const chosen = ansObj[sIdx];
+                const statementCorrect = chosen === st.ans;
                 let rowBg = 'sub-opt-btn';
-                if (showKey) rowBg = (chosen === st.ans) ? 'bg-fuchsia-600/20 border-fuchsia-600' : 'bg-rose-600/20 border-rose-600';
+                if (showKey && chosen !== undefined) rowBg = statementCorrect ? 'answer-correct' : 'answer-wrong';
                 const subLvBadge = (showLevel && st.level)
                   ? `<span class="ml-1.5 px-1.5 py-0.5 rounded text-[10px] font-bold ${getLevelMeta(st.level).badgeCls}">${getLevelMeta(st.level).short}</span>`
                   : '';
                 return `
                   <div class="p-2.5 sm:p-3 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-2 ${rowBg}">
-                    <div class="text-xs sm:text-sm flex-1">${st.text}${subLvBadge} ${showKey ? `<span class="ml-1.5 font-extrabold text-xs">(${st.ans ? 'ĐÚNG' : 'SAI'})</span>` : ''}</div>
+                    <div class="text-xs sm:text-sm flex-1">${st.text}${subLvBadge} ${showKey && chosen !== undefined ? `<span class="ml-1.5 font-extrabold text-xs">(${st.ans ? 'ĐÚNG' : 'SAI'})</span>` : ''}</div>
                     <div class="flex items-center gap-1.5 shrink-0">
-                      <button onclick="handleSelectPart2('${q.id}', ${sIdx}, true)" class="px-3.5 py-1.5 rounded-lg text-xs font-bold border ${chosen === true ? 'bg-fuchsia-600 text-white border-fuchsia-600' : ''}">Đúng</button>
-                      <button onclick="handleSelectPart2('${q.id}', ${sIdx}, false)" class="px-3.5 py-1.5 rounded-lg text-xs font-bold border ${chosen === false ? 'bg-rose-600 text-white border-rose-600' : ''}">Sai</button>
+                      <button ${isSubmitted ? 'disabled' : ''} onclick="handleSelectPart2('${q.id}', ${sIdx}, true)" class="px-3.5 py-1.5 rounded-lg text-xs font-bold border ${chosen === true ? (showKey ? (st.ans ? 'answer-correct' : 'answer-wrong') : 'bg-pink-600 text-white border-pink-600') : ''}">Đúng</button>
+                      <button ${isSubmitted ? 'disabled' : ''} onclick="handleSelectPart2('${q.id}', ${sIdx}, false)" class="px-3.5 py-1.5 rounded-lg text-xs font-bold border ${chosen === false ? (showKey ? (!st.ans ? 'answer-correct' : 'answer-wrong') : 'bg-pink-600 text-white border-pink-600') : ''}">Sai</button>
                     </div>
                   </div>`;
               }).join('')}
             </div>
-            ${showKey ? renderExplanationBlock(q) : ''}
+            ${showKey ? resultBadge(allCorrect) + renderExplanationBlock(q) : (showResultOnly ? resultBadge(allCorrect) : '')}
           </div>`;
       }
 
       const val = state.userAnswers[q.id] || '';
+      const normalizedUser = String(val).trim().replace(/,/g, '.').toLowerCase();
+      const normalizedAnswer = String(q.ans ?? '').trim().replace(/,/g, '.').toLowerCase();
+      const typedCorrect = normalizedUser !== '' && normalizedUser === normalizedAnswer;
       return `
         <div id="${cardId}" data-box-id="${boxId}" class="custom-box p-4 sm:p-5 space-y-3">
           <button class="box-paint-btn" onclick="openBoxCustomizer('${boxId}')" title="Tùy chỉnh khung câu hỏi này">🎨</button>
           ${headerHtml}
           <div class="text-sm font-semibold p-2.5 rounded-xl inner-content-box">${q.q}</div>
           <div class="flex gap-2 max-w-sm">
-            <input type="text" ${showKey ? 'disabled' : ''} value="${val}" oninput="handleInputPart3('${q.id}', this.value)" placeholder="Nhập câu trả lời..." class="flex-1 px-3 py-2 rounded-xl text-sm font-bold sub-opt-btn" />
+            <input type="text" ${isSubmitted ? 'disabled' : ''} value="${String(val).replace(/"/g, '&quot;')}" oninput="handleInputPart3('${q.id}', this.value)" placeholder="Nhập câu trả lời..." class="flex-1 px-3 py-2 rounded-xl text-sm font-bold sub-opt-btn" />
           </div>
-          ${showKey ? `<div class="text-xs font-bold text-fuchsia-600">Đáp án chuẩn: ${q.ans}</div>${renderExplanationBlock(q)}` : ''}
+          ${showKey ? `<div class="${typedCorrect ? 'answer-correct' : 'answer-wrong'} p-2 rounded-lg text-xs font-bold">${typedCorrect ? '✓ Chính xác' : `✕ Chưa chính xác • Đáp án chuẩn: ${q.ans}`}</div>${renderExplanationBlock(q)}` : (showResultOnly ? resultBadge(typedCorrect) : '')}
         </div>`;
     }
 
@@ -3859,7 +3950,7 @@
 
       document.getElementById('rep-lesson-breakdown').innerHTML = Array.from(lessonMap.values()).map(item => {
         const pct = item.max > 0 ? Math.min(100, Math.round((item.earned / item.max) * 100)) : 0;
-        const barColor = pct >= 80 ? 'bg-fuchsia-500' : (pct >= 50 ? 'bg-pink-500' : 'bg-rose-500');
+        const barColor = pct >= 80 ? 'bg-green-500' : (pct >= 50 ? 'bg-amber-500' : 'bg-red-500');
         return `
           <div class="p-3 rounded-xl border space-y-2" style="background-color: var(--sub-bg-color); border-color: var(--border-color);">
             <div class="flex items-start sm:items-center justify-between gap-2">
@@ -4654,6 +4745,7 @@
       await initThemeSystem();
       initAiConfig();
       loadProgressFromLocal();
+      syncAnswerModeSettingsUI();
       loadCachedDataset();
       renderTheory();
       populateExamSelector();
