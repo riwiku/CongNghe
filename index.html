@@ -2580,8 +2580,17 @@
 
     function getAllAvailableLessonsList() {
       const map = new Map();
-      appData.theory.forEach(t => map.set(t.id, t.title));
+      // Gộp bài trùng: cùng số "Bài N" thì dùng chung id bên lý thuyết
+      const soBai = s => (String(s || '').normalize('NFC').match(/Bài\s*(\d+)/i) || [])[1];
+      const idTheoSo = new Map();
+      appData.theory.forEach(t => {
+        map.set(t.id, t.title);
+        const n = soBai(t.title);
+        if (n && !idTheoSo.has(n)) idTheoSo.set(n, t.id);
+      });
       appData.bank.forEach(q => {
+        const id = idTheoSo.get(soBai(q.lessonName));
+        if (id && !map.has(q.lessonId)) q.lessonId = id;
         if (q.lessonId && !map.has(q.lessonId)) {
           map.set(q.lessonId, q.lessonName || q.lessonId);
         }
