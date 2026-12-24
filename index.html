@@ -734,6 +734,13 @@
       #mobile-tools-drawer,
       #mobile-tools-drawer .mobile-drawer-card { animation: none !important; }
     }
+  .reveal-seg{display:inline-flex;border-radius:12px;border:1px solid var(--border-color);background:var(--sub-bg-color);overflow:hidden}
+  .reveal-seg button{padding:6px 11px;font-size:11.5px;font-weight:800;color:inherit;background:transparent;border:0;cursor:pointer;white-space:nowrap;transition:background-color .15s}
+  .reveal-seg button+button{border-left:1px solid var(--border-color)}
+  .reveal-seg button:hover{background:rgba(109,40,217,.12)}
+  .reveal-seg button.reveal-on{background:linear-gradient(135deg,#6d28d9,#c026d3);color:#fff}
+  .reveal-seg-lg{display:grid;grid-template-columns:1fr 1fr;width:100%}
+  .reveal-seg-lg button{padding:9px 8px;white-space:normal;line-height:1.25}
 </style>
 </head>
 <body>
@@ -934,9 +941,7 @@
               <span>🏷️ Hiện nhãn độ khó</span>
             </label>
             <span class="opacity-30 hidden sm:inline">|</span>
-            <button type="button" onclick="toggleAnswerModeSettings()" id="answer-mode-settings-btn" class="px-3 py-1.5 rounded-xl border font-extrabold text-xs bg-emerald-600/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/30 hover:bg-emerald-600/15">
-              ⚙️ Tùy chỉnh cách hiện đáp án
-            </button>
+            <div class="reveal-seg" role="group" aria-label="Cách hiện đáp án"><button type="button" data-reveal="immediate" onclick="setAnswerFeedbackMode('immediate')">⚡ Hiện ngay khi chọn</button><button type="button" data-reveal="after-submit" onclick="setAnswerFeedbackMode('after-submit')">📩 Sau khi nộp</button></div>
             <div class="flex items-center gap-1.5">
               <span class="font-extrabold text-violet-600 dark:text-violet-400">⏱️ Thời gian:</span>
               <select id="exam-duration-select" class="px-2.5 py-1.5 rounded-xl inner-content-box font-extrabold">
@@ -947,19 +952,6 @@
               </select>
             </div>
           </div>
-        </div>
-
-        <div id="answer-mode-settings-panel" class="hidden mt-3 p-3 sm:p-4 rounded-xl border space-y-2" style="background:var(--sub-bg-color);border-color:var(--border-color)">
-          <div class="font-extrabold text-sm">⚙️ Cách hiển thị kết quả khi làm bài</div>
-          <label class="flex items-start gap-2.5 p-2.5 rounded-xl border cursor-pointer" style="border-color:var(--border-color)">
-            <input type="radio" name="answer-feedback-mode" value="immediate" class="mt-1 accent-emerald-600" onchange="setAnswerFeedbackMode(this.value)">
-            <span><b class="text-sm">Hiện đáp án ngay sau khi chọn</b><span class="block text-xs opacity-75 mt-0.5">Tô xanh đáp án đúng, tô đỏ lựa chọn sai và hiển thị giải thích cho câu đã trả lời.</span></span>
-          </label>
-          <label class="flex items-start gap-2.5 p-2.5 rounded-xl border cursor-pointer" style="border-color:var(--border-color)">
-            <input type="radio" name="answer-feedback-mode" value="after-submit" class="mt-1 accent-emerald-600" onchange="setAnswerFeedbackMode(this.value)">
-            <span><b class="text-sm">Ẩn đáp án đến khi nộp đề</b><span class="block text-xs opacity-75 mt-0.5">Trong lúc làm bài không tiết lộ đáp án. Khi nộp, chỉ báo câu đúng/sai, không mở đáp án chuẩn và lời giải.</span></span>
-          </label>
-          <p id="answer-mode-settings-note" class="text-[11px] opacity-70">Thiết lập được lưu trên thiết bị này và áp dụng cho cả đề cụ thể lẫn đề tự tạo.</p>
         </div>
 
         <!-- CHẾ ĐỘ A: ĐỀ CỤ THỂ TỪ EXAMS.JSON -->
@@ -974,7 +966,8 @@
             </div>
 
             <div class="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center">
-              <select id="exam-selector" onchange="onSelectSpecificExam(this.value)" class="flex-1 specific-select-input"></select>
+              <select id="exam-school-filter" onchange="onChangeSchoolFilter(this.value)" aria-label="Lọc đề theo trường" class="md:w-64 shrink-0 specific-select-input"><option value="all" class="text-slate-900">🏫 Tất cả trường (0 đề)</option></select>
+              <select id="exam-selector" onchange="onSelectSpecificExam(this.value)" class="flex-1 min-w-0 specific-select-input"></select>
               <button id="btn-top-enter-room" onclick="openExamRoom(state.specificExam)" class="hidden px-5 py-3 rounded-xl text-xs font-extrabold bg-fuchsia-600 hover:bg-fuchsia-700 text-white shadow-md shrink-0 flex items-center justify-center gap-1.5 transition">
                 <span>🎯</span><span>Vào Phòng Thi Thử</span>
               </button>
@@ -2716,12 +2709,63 @@
       updateAvailableBankCount();
     }
 
-    function populateExamSelector() {
+    function detectExamSchool(ex) {
+      if (!ex) return 'Chưa phân loại trường';
+      if (ex.school && String(ex.school).trim()) {
+        return String(ex.school).trim();
+      }
+      const title = String(ex.title || '').trim();
+      if (!title) return 'Chưa phân loại trường';
+
+      // Tách các cụm tên trường/sở thường gặp trong tiêu đề đề thi JSON
+      const patterns = [
+        /(?:Trường\s+)?THPT\s+(?:Chuyên\s+)?[^\-\–\—\(\)\[\]\|\,\;\:]+/i,
+        /Trường\s+[^\-\–\—\(\)\[\]\|\,\;\:]+/i,
+        /Sở\s+GD(?:\s*&\s*|\s+và\s+)?ĐT\s+[^\-\–\—\(\)\[\]\|\,\;\:]+/i,
+        /Chuyên\s+[^\-\–\—\(\)\[\]\|\,\;\:]+/i
+      ];
+
+      for (const regex of patterns) {
+        const match = title.match(regex);
+        if (match && match[0]) {
+          let cleaned = match[0]
+            // Cắt bỏ phần năm học, lần thi, mã đề hoặc môn học dính phía sau
+            .replace(/\s+(?:lần\s*\d+|năm\s*(?:học)?\s*\d{4}.*|học\s*kỳ.*|hk\s*\d.*|giữa\s*kỳ.*|cuối\s*kỳ.*|khảo\s*sát.*|thi\s*thử.*|môn\s+.*|lớp\s+\d+.*|\d{4}\s*[-–]\s*\d{4}.*)$/i, '')
+            .replace(/[\s\-\–\—\.\,]+$/, '')
+            .trim();
+          if (cleaned.length >= 4) return cleaned;
+        }
+      }
+      return 'Đề tổng hợp / Khác';
+    }
+
+    function normalizeSchoolKey(name) {
+      return String(name || '')
+        .toLowerCase()
+        .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+        .replace(/đ/g, 'd')
+        .replace(/^truong\s+/, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function onChangeSchoolFilter(schoolKey) {
+      state.selectedSchoolFilter = schoolKey || 'all';
+      populateExamSelector(true);
+    }
+
+    function populateExamSelector(fromSchoolChange = false) {
       const sel = document.getElementById('exam-selector');
+      const schoolSel = document.getElementById('exam-school-filter');
+      const schoolBadge = document.getElementById('school-filter-badge');
       const prevVal = sel.value;
       const btnTopRoom = document.getElementById('btn-top-enter-room');
 
       if (!appData.exams.length) {
+        if (schoolSel) {
+          schoolSel.innerHTML = `<option value="all" class="text-slate-900">🏫 Tất cả trường (0 đề)</option>`;
+        }
+        if (schoolBadge) schoolBadge.textContent = 'Kho đề chuẩn GitHub';
         sel.innerHTML = `<option value="" class="text-slate-900">-- Chưa có dữ liệu từ exams.json --</option>`;
         document.getElementById('exam-meta-info').innerHTML = `<span class="text-violet-600 font-semibold">⚠️ Hãy kết nối GitHub hoặc nạp file exams.json để tải danh sách đề.</span>`;
         if (btnTopRoom) btnTopRoom.classList.add('hidden');
@@ -2730,23 +2774,62 @@
         return;
       }
 
-      const defaultOption = `<option value="" class="text-slate-900">-- Vui lòng chọn một đề thi (${appData.exams.length} đề có sẵn) --</option>`;
-      const examOptions = appData.exams.map(ex => {
+      // Gom nhóm tự động danh sách trường từ dữ liệu JSON
+      const schoolMap = new Map();
+      appData.exams.forEach(ex => {
+        const displayName = detectExamSchool(ex);
+        const key = normalizeSchoolKey(displayName);
+        ex._schoolKey = key;
+        ex._schoolName = displayName;
+        if (!schoolMap.has(key)) {
+          schoolMap.set(key, { key, label: displayName, count: 0 });
+        }
+        schoolMap.get(key).count += 1;
+      });
+
+      const schools = Array.from(schoolMap.values()).sort((a, b) =>
+        a.label.localeCompare(b.label, 'vi', { sensitivity: 'base' })
+      );
+
+      if (!state.selectedSchoolFilter || (state.selectedSchoolFilter !== 'all' && !schoolMap.has(state.selectedSchoolFilter))) {
+        state.selectedSchoolFilter = 'all';
+      }
+
+      if (schoolSel) {
+        const allOpt = `<option value="all" class="text-slate-900">🏫 Tất cả trường (${appData.exams.length} đề)</option>`;
+        const schoolOpts = schools.map(s =>
+          `<option value="${s.key}" class="text-slate-900">🏫 ${s.label} (${s.count} đề)</option>`
+        ).join('');
+        schoolSel.innerHTML = allOpt + schoolOpts;
+        schoolSel.value = state.selectedSchoolFilter;
+      }
+
+      if (schoolBadge) {
+        schoolBadge.textContent = `${schools.length} trường • ${appData.exams.length} đề`;
+      }
+
+      const visibleExams = state.selectedSchoolFilter === 'all'
+        ? appData.exams
+        : appData.exams.filter(ex => ex._schoolKey === state.selectedSchoolFilter);
+
+      const defaultOption = `<option value="" class="text-slate-900">-- Chọn đề thi (${visibleExams.length} đề phù hợp) --</option>`;
+      const examOptions = visibleExams.map(ex => {
         const sub = state.submittedExams[ex.id];
         const badge = sub ? ` (Đã nộp: ${sub.score.toFixed(2)}đ)` : '';
         return `<option value="${ex.id}" class="text-slate-900">${ex.title}${badge}</option>`;
       }).join('');
       sel.innerHTML = defaultOption + examOptions;
 
-      const hasValidPrev = prevVal && appData.exams.some(e => e.id === prevVal);
+      const hasValidPrev = prevVal && visibleExams.some(e => e.id === prevVal);
       if (hasValidPrev) {
         sel.value = prevVal;
-        onSelectSpecificExam(prevVal, false);
+        onSelectSpecificExam(prevVal, fromSchoolChange);
       } else {
         sel.value = '';
-        onSelectSpecificExam('', false);
+        onSelectSpecificExam('', fromSchoolChange);
       }
     }
+
 
     function onSelectSpecificExam(examId, shouldRender = true) {
       const btnTopRoom = document.getElementById('btn-top-enter-room');
@@ -3157,21 +3240,27 @@
       }
     }
 
-    function toggleAnswerModeSettings() {
-      const panel = document.getElementById('answer-mode-settings-panel');
-      if (!panel) return;
-      panel.classList.toggle('hidden');
-      syncAnswerModeSettingsUI();
+    function syncAnswerModeSettingsUI() {
+      document.querySelectorAll('[data-reveal]').forEach(b => {
+        const on = b.dataset.reveal === state.answerFeedbackMode;
+        b.classList.toggle('reveal-on', on);
+        b.setAttribute('aria-pressed', String(on));
+      });
     }
 
-    function syncAnswerModeSettingsUI() {
-      document.querySelectorAll('input[name="answer-feedback-mode"]').forEach(el => {
-        el.checked = el.value === state.answerFeedbackMode;
-      });
-      const btn = document.getElementById('answer-mode-settings-btn');
-      if (btn) btn.textContent = state.answerFeedbackMode === 'immediate'
-        ? '⚙️ Cách hiện đáp án: Ngay sau khi chọn'
-        : '⚙️ Cách hiện đáp án: Khi nộp đề';
+    function isQuestionRevealed(q, isSubmitted) {
+      if (isSubmitted) return true;
+      if (state.answerFeedbackMode !== 'immediate') return false;
+      const v = state.userAnswers[q.id];
+      if (q._part === 1 || q.options) return v !== undefined && v !== null;
+      if (q._part === 2 || q.statements) return (q.statements || []).length > 0 && q.statements.every((_, i) => typeof (v || {})[i] === 'boolean');
+      return !!state.checkedShort?.[q.id] && String(v ?? '').trim() !== '';
+    }
+
+    function checkShortAnswer(qId) {
+      if (String(state.userAnswers[qId] ?? '').trim() === '') { showToast('⚠️ Hãy nhập kết quả trước khi kiểm tra.'); return; }
+      (state.checkedShort ||= {})[qId] = true;
+      if (state.isExamRoom) renderExamRoom(); else renderPracticeView();
     }
 
     function setAnswerFeedbackMode(mode) {
@@ -3623,12 +3712,8 @@
       const lessonLabel = q.lessonName || appData.theory.find(t => t.id === q.lessonId)?.title?.split(':')[0] || 'Công nghệ 12';
       const flagged = !!state.flaggedQuestions[q.id];
       const immediate = state.answerFeedbackMode === 'immediate';
-      const answered = isQuestionAnswered(q);
-      const hasAnyResponse = q._part === 2
-        ? Object.keys(state.userAnswers[q.id] || {}).length > 0
-        : answered;
-      const showKey = immediate && hasAnyResponse;
-      const showResultOnly = isSubmitted && (!immediate || !hasAnyResponse);
+      const showKey = isQuestionRevealed(q, isSubmitted);
+      const showResultOnly = false;
       const showLevel = isSubmitted || state.showLevelBadgeDuringTest;
       const lvMeta = getLevelMeta(q.level);
 
@@ -3721,7 +3806,8 @@
           ${headerHtml}
           <div class="text-sm font-semibold p-2.5 rounded-xl inner-content-box">${q.q}</div>
           <div class="flex gap-2 max-w-sm">
-            <input type="text" ${isSubmitted ? 'disabled' : ''} value="${String(val).replace(/"/g, '&quot;')}" oninput="handleInputPart3('${q.id}', this.value)" placeholder="Nhập câu trả lời..." class="flex-1 px-3 py-2 rounded-xl text-sm font-bold sub-opt-btn" />
+            <input type="text" ${showKey ? 'disabled' : ''} onkeydown="if(event.key==='Enter'&&state.answerFeedbackMode==='immediate')checkShortAnswer('${q.id}')" value="${String(val).replace(/"/g, '&quot;')}" oninput="handleInputPart3('${q.id}', this.value)" placeholder="Nhập câu trả lời..." class="flex-1 px-3 py-2 rounded-xl text-sm font-bold sub-opt-btn" />
+            ${!showKey && immediate ? `<button type="button" onclick="checkShortAnswer('${q.id}')" class="px-3.5 py-2 rounded-xl bg-violet-700 text-white text-xs font-extrabold shrink-0">Kiểm tra</button>` : ''}
           </div>
           ${showKey ? `<div class="${typedCorrect ? 'answer-correct' : 'answer-wrong'} p-2 rounded-lg text-xs font-bold">${typedCorrect ? '✓ Chính xác' : `✕ Chưa chính xác • Đáp án chuẩn: ${q.ans}`}</div>${renderExplanationBlock(q)}` : (showResultOnly ? resultBadge(typedCorrect) : '')}
         </div>`;
@@ -3740,6 +3826,8 @@
     function handleSelectPart1(qId, optIdx) {
       const activeEx = state.isExamRoom ? state.roomExam : getDisplayedPracticeExam();
       if (activeEx && state.submittedExams[activeEx.id]) return;
+    const cur = (activeEx?.part1 || []).find(x => x.id === qId);
+    if (cur && isQuestionRevealed({ ...cur, _part: 1 }, false)) return;
 
       state.userAnswers[qId] = optIdx;
       saveProgressToLocal();
@@ -3754,6 +3842,8 @@
     function handleSelectPart2(qId, subIdx, val) {
       const activeEx = state.isExamRoom ? state.roomExam : getDisplayedPracticeExam();
       if (activeEx && state.submittedExams[activeEx.id]) return;
+    const cur = (activeEx?.part2 || []).find(x => x.id === qId);
+    if (cur && isQuestionRevealed({ ...cur, _part: 2 }, false)) return;
 
       if (!state.userAnswers[qId]) state.userAnswers[qId] = {};
       state.userAnswers[qId][subIdx] = val;
